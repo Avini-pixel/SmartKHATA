@@ -1,0 +1,52 @@
+{
+  "note": "Illustrative sample records only. These are not automatically added to your live shop data.",
+  "profile": {
+    "shopName": "Green Leaf Stores",
+    "ownerName": "Anita Kumar",
+    "phone": "98765 43210",
+    "upiId": "greenleaf@example",
+    "address": "12 Market Road, Patna",
+    "tax": 5,
+    "currency": "INR"
+  },
+  "products": [
+    { "name": "Whole wheat bread", "code": "BREAD-01", "price": 42 },
+    { "name": "Farm eggs (6 pack)", "code": "EGG-06", "price": 68 },
+    { "name": "Fresh milk (1 L)", "code": "MILK-1L", "price": 59 },
+    { "name": "Tea leaves (250 g)", "code": "TEA-250", "price": 115 }
+  ],
+  "bills": [
+    {
+      "number": "BB-20261115-001",
+      "date": "2026-11-15T10:35:00.000Z",
+      "dateKey": "2026-11-15",
+      "customerName": "Riya Sharma",
+      "currency": "INR",
+      "items": [
+        { "name": "Whole wheat bread", "qty": 2, "unitPrice": 42, "total": 84 },
+        { "name": "Fresh milk (1 L)", "qty": 1, "unitPrice": 59, "total": 59 }
+      ],
+      "subtotal": 143,
+      "discount": 10,
+      "rate": 5,
+      "tax": 6.65,
+      "grandTotal": 139.65
+    },
+    {
+      "number": "BB-20261115-002",
+      "date": "2026-11-15T14:20:00.000Z",
+      "dateKey": "2026-11-15",
+      "customerName": "Walk-in",
+      "currency": "INR",
+      "items": [
+        { "name": "Farm eggs (6 pack)", "qty": 1, "unitPrice": 68, "total": 68 },
+        { "name": "Tea leaves (250 g)", "qty": 1, "unitPrice": 115, "total": 115 }
+      ],
+      "subtotal": 183,
+      "discount": 0,
+      "rate": 5,
+      "tax": 9.15,
+      "grandTotal": 192.15
+    }
+  ]
+}
