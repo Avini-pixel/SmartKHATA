@@ -73,3 +73,11 @@ If Node.js is installed, open PowerShell in this folder and run `node tests/calc
 - The app does not verify payment, issue a tax invoice certificate, or connect to a payment provider.
 - Bill image sharing uses the device share feature when available; otherwise download the image and attach it in WhatsApp yourself.
 - There is no cloud sync or backup restore/import screen in this first standalone release.
+
+TRY SMART KHATA HERE : 
+
+https://avini-pixel.github.io/SmartKHATA/
+
+SmartKHATA - a simple digital billing solution designed to make bill managanement easier 
+
+
